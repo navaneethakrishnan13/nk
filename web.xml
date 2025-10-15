@@ -1,0 +1,19 @@
+<context-param>
+    <param-name>auth0.domain</param-name>
+    <param-value>your-app.auth0.com</param-value>
+</context-param>
+
+<context-param>
+    <param-name>auth0.clientId</param-name>
+    <param-value>YOUR_CLIENT_ID_HERE</param-value>
+</context-param>
+
+<context-param>
+    <param-name>auth0.clientSecret</param-name>
+    <param-value>YOUR_CLIENT_SECRET_HERE</param-value>
+</context-param>
+
+<context-param>
+    <param-name>auth0.redirectUri</param-name>
+    <param-value>http://localhost:3000/portal/home</param-value>
+</context-param>
